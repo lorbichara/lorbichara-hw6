@@ -1,0 +1,156 @@
+{
+  "accounts": [
+    {
+      "account_id": "checking_001",
+      "name": "Chase Checking",
+      "type": "depository",
+      "subtype": "checking",
+      "balance": {
+        "available": 2500.00,
+        "current": 2500.00
+      }
+    },
+    {
+      "account_id": "savings_001",
+      "name": "Chase Savings",
+      "type": "depository",
+      "subtype": "savings",
+      "balance": {
+        "available": 8500.00,
+        "current": 8500.00
+      }
+    },
+    {
+      "account_id": "credit_001",
+      "name": "Chase Freedom Credit Card",
+      "type": "credit",
+      "subtype": "credit_card",
+      "balance": {
+        "available": 2000.00,
+        "current": 3500.00
+      }
+    },
+    {
+      "account_id": "credit_002",
+      "name": "Discover Credit Card",
+      "type": "credit",
+      "subtype": "credit_card",
+      "balance": {
+        "available": 1500.00,
+        "current": 2500.00
+      }
+    },
+    {
+      "account_id": "loan_001",
+      "name": "Student Loan",
+      "type": "loan",
+      "subtype": "student",
+      "balance": {
+        "available": 0.00,
+        "current": 15000.00
+      }
+    },
+    {
+      "account_id": "loan_002",
+      "name": "Auto Loan",
+      "type": "loan",
+      "subtype": "auto",
+      "balance": {
+        "available": 0.00,
+        "current": 8000.00
+      }
+    }
+  ],
+  "transactions": [
+    {
+      "account_id": "checking_001",
+      "amount": 4500.00,
+      "date": "2024-01-01",
+      "name": "Salary Deposit",
+      "merchant_name": "Employer Corp",
+      "category": ["Income", "Payroll"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -1200.00,
+      "date": "2024-01-01",
+      "name": "Rent Payment",
+      "merchant_name": "Landlord",
+      "category": ["Rent"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -300.00,
+      "date": "2024-01-02",
+      "name": "Grocery Store",
+      "merchant_name": "Whole Foods",
+      "category": ["Food and Drink", "Groceries"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -150.00,
+      "date": "2024-01-03",
+      "name": "Gas Station",
+      "merchant_name": "Shell",
+      "category": ["Gas Stations"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -200.00,
+      "date": "2024-01-05",
+      "name": "Electric Bill",
+      "merchant_name": "Electric Company",
+      "category": ["Utilities"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -80.00,
+      "date": "2024-01-05",
+      "name": "Internet Bill",
+      "merchant_name": "Comcast",
+      "category": ["Utilities"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -400.00,
+      "date": "2024-01-10",
+      "name": "Restaurant",
+      "merchant_name": "Fine Dining",
+      "category": ["Food and Drink", "Restaurants"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -100.00,
+      "date": "2024-01-12",
+      "name": "Gym Membership",
+      "merchant_name": "Fitness Center",
+      "category": ["Recreation", "Gyms and Fitness Centers"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -250.00,
+      "date": "2024-01-15",
+      "name": "Credit Card Payment",
+      "merchant_name": "Chase",
+      "category": ["Transfer", "Credit Card"]
+    },
+    {
+      "account_id": "checking_001",
+      "amount": -500.00,
+      "date": "2024-01-20",
+      "name": "Savings Transfer",
+      "merchant_name": "Chase",
+      "category": ["Transfer", "Savings"]
+    }
+  ],
+  "income": {
+    "monthly_salary": 4500.00,
+    "additional_income": 0.00,
+    "total_monthly_income": 4500.00
+  },
+  "goals": {
+    "emergency_fund_target": 10000.00,
+    "debt_payoff_target": 25000.00,
+    "savings_rate_target": 0.20
+  }
+}
